@@ -1,14 +1,14 @@
 <img src="./assets/hero.svg" alt="Zaid Bin Naveed, AI/ML Engineer. A causal self-attention map computed over the letters of the name, drawn in the viridis colormap." width="100%"/>
 
-I build applied AI systems (LLM agents, retrieval, computer vision, and evaluation tooling) and I care most about the part that makes them trustworthy: a measurable claim, a reproducible setup, and an honest statement of what the system cannot do.
+I’m Zaid Bin Naveed. I build AI systems and the tools to evaluate them. My work ranges from training a small transformer to checking whether an automated browser test still clicks the right button.
+
+[Portfolio](https://zaid-portfolio-drab.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/zaid-bin-naveed-b34559293/) · [Email](mailto:zaidbinnaveed04@gmail.com)
 
 <img src="./assets/headers/now.svg" alt="Now" width="100%"/>
 
-- **Hemzo Media** (Sep 2026 – present): designing agentic workflows and LLM-backed automation pipelines in production.
-- **HealWright**: self-healing Playwright selectors that verify every heal before trusting it.
-- **FAST NUCES**: final year of a BS in Artificial Intelligence (computer vision, AI engineering, agentic systems).
+At **Hemzo Media**, I design agent workflows and LLM automation for production. Previously, I worked on retrieval evaluation and editorial ranking at **FlyRank AI**. I’m completing a BS in Artificial Intelligence at **FAST NUCES**.
 
-Previously: **AI Intern at FlyRank AI** (Jun – Aug 2026), retrieval evaluation and a content-opportunity scoring model.
+I’m working on [HealWright](https://github.com/zaidbinnaveed/HealWright), a pytest-playwright plugin that checks the outcome of a replacement action when a selector breaks.
 
 <img src="./assets/headers/selected-work.svg" alt="Selected work" width="100%"/>
 
@@ -25,7 +25,9 @@ Previously: **AI Intern at FlyRank AI** (Jun – Aug 2026), retrieval evaluation
   <a href="https://github.com/zaidbinnaveed/HireSense-AI"><img src="./assets/cards/hiresense.svg" alt="HireSense AI: level-adaptive LLM mock interviewer, four seniority tracks by ten domains, streamed responses and a JSON-schema scorecard." width="49%"/></a>
 </p>
 
-The transformer has a long-form [write-up on Medium](https://medium.com/@zaidbinnaveed04/building-gpt-from-scratch-the-mathematics-architecture-training-and-engineering-behind-our-8e13a74ea747). Also: [**Movify**](https://github.com/zaidbinnaveed/Movify) (explainable recommenders) · [**Derm Nexus AI**](https://github.com/zaidbinnaveed/Derm-Nexus-AI) (EfficientNet-B3 lesion classifier, end to end).
+I wrote about [building the transformer from scratch](https://medium.com/@zaidbinnaveed04/building-gpt-from-scratch-the-mathematics-architecture-training-and-engineering-behind-our-8e13a74ea747).
+
+More projects · [**Movify**](https://github.com/zaidbinnaveed/Movify) (explainable recommenders) · [**Derm Nexus AI**](https://github.com/zaidbinnaveed/Derm-Nexus-AI) (EfficientNet-B3 lesion classifier, end to end).
 
 <img src="./assets/headers/toolkit.svg" alt="Toolkit" width="100%"/>
 
