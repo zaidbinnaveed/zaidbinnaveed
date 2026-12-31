@@ -1,59 +1,37 @@
 <img src="./assets/hero.svg" alt="Zaid Bin Naveed, AI/ML Engineer. A causal self-attention map computed over the letters of the name, drawn in the viridis colormap." width="100%"/>
 
-I’m Zaid Bin Naveed. I build AI systems and the tools to evaluate them. My work ranges from training a small transformer to checking whether an automated browser test still clicks the right button.
+# Zaid Bin Naveed
 
-[Portfolio](https://zaid-portfolio-drab.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/zaid-bin-naveed-b34559293/) · [Email](mailto:zaidbinnaveed04@gmail.com)
+**AI/ML Engineer · Karachi, Pakistan**  
+[Portfolio](https://zaid-portfolio-drab.vercel.app/) · [CV](https://zaid-portfolio-drab.vercel.app/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/zaid-bin-naveed-b34559293/) · [Email](mailto:zaidbinnaveed04@gmail.com)
 
-<img src="./assets/headers/now.svg" alt="Now" width="100%"/>
+I build machine learning systems and design tests for the decisions they make. Two questions guide my work. When should an automated system stop and ask for review? How much does a model improve what a person can accomplish in a fixed amount of time?
 
-At **Hemzo Media**, I design agent workflows and LLM automation for production. Previously, I worked on retrieval evaluation and editorial ranking at **FlyRank AI**. I’m completing a BS in Artificial Intelligence at **FAST NUCES**.
+## Selected engineering work
 
-I’m working on [HealWright](https://github.com/zaidbinnaveed/HealWright), a pytest-playwright plugin that checks the outcome of a replacement action when a selector breaks.
+| Case study | Design and evaluation |
+| --- | --- |
+| [HealWright](https://zaid-portfolio-drab.vercel.app/projects/healwright) | A pytest plugin replays a proposed browser action in isolation and compares its effects with a known good run. Across three runs of a controlled benchmark, it accepted no incorrect repairs on the ten deliberately misleading cases. |
+| [FlyRank](https://zaid-portfolio-drab.vercel.app/projects/flyrank) | With a budget of 50 pages per review, a random forest surfaced 37 declining pages on held-out clients. The rules flagged 12 in the same space. |
+| [Shakespearean LLM](https://zaid-portfolio-drab.vercel.app/projects/transformer) | I studied a decoder with 809,984 parameters. In a controlled comparison, halving its depth increased validation loss more than reducing the head count or context length. |
+| [CareBridge](https://zaid-portfolio-drab.vercel.app/projects/carebridge) | Five home nursing portals share authentication and audit logs. Follow how role checks govern onboarding, timekeeping and rate approvals. |
 
-<img src="./assets/headers/selected-work.svg" alt="Selected work" width="100%"/>
+[Explore all projects](https://zaid-portfolio-drab.vercel.app/projects) · [Research methods and limitations](https://zaid-portfolio-drab.vercel.app/research) · [Technical writing](https://zaid-portfolio-drab.vercel.app/writing)
 
-<p>
-  <a href="https://github.com/zaidbinnaveed/HealWright"><img src="./assets/cards/healwright.svg" alt="HealWright: pytest-playwright plugin. 0 false heals on trap scenarios; 99.2% true heal rate, 100% precision on a 50-scenario frozen benchmark." width="49%"/></a>
-  <a href="https://github.com/zaidbinnaveed/AI-Engineering-Assignment-01"><img src="./assets/cards/shakespeare-llm.svg" alt="Shakespearean LLM: decoder-only transformer from scratch. Validation perplexity 10.36; 809,984 parameters; 331 tests passing." width="49%"/></a>
-</p>
-<p>
-  <a href="https://github.com/zaidbinnaveed/Cereberus"><img src="./assets/cards/cereberus.svg" alt="Cereberus: local-first face-gated access control with blink liveness, five explicit decision states and an audit log." width="49%"/></a>
-  <a href="https://github.com/zaidbinnaveed/FlyRank-ML-Internship"><img src="./assets/cards/flyrank.svg" alt="FlyRank Content Scoring: precision@50 of 0.74 on a 30k-row client-group holdout, with leakage checks and reason codes." width="49%"/></a>
-</p>
-<p>
-  <a href="https://github.com/zaidbinnaveed/Spidey"><img src="./assets/cards/spidey.svg" alt="Spidey: parallel crawler with semaphore-gated fetching, a thread-safe inverted index and live SSE telemetry." width="49%"/></a>
-  <a href="https://github.com/zaidbinnaveed/HireSense-AI"><img src="./assets/cards/hiresense.svg" alt="HireSense AI: level-adaptive LLM mock interviewer, four seniority tracks by ten domains, streamed responses and a JSON-schema scorecard." width="49%"/></a>
-</p>
+## Experience
+
+- **Verxeon Technologies · AI Intern** — I develop CareBridge workflows with Next.js, TypeScript and PostgreSQL.
+- **Hemzo Media · AI Automation Engineer** — I build editorial automation, including a feed pipeline that deduplicates articles and gives editors five signals to explain each ranking.
+- **FlyRank AI · Former AI Intern** — I evaluated semantic retrieval and built a ranked review queue with reasons for each recommendation.
+
+I’m pursuing a BS in Artificial Intelligence at FAST-NUCES.
+
+## Engineering toolkit
+
+| Area | Tools |
+| --- | --- |
+| Modeling and evaluation | Python, PyTorch, scikit-learn, pandas, NumPy, OpenCV |
+| Applications and data | FastAPI, PostgreSQL, TypeScript, React, Next.js |
+| Testing and delivery | pytest, Playwright, Docker, GitHub Actions, Vercel |
 
 I wrote about [building the transformer from scratch](https://medium.com/@zaidbinnaveed04/building-gpt-from-scratch-the-mathematics-architecture-training-and-engineering-behind-our-8e13a74ea747).
-
-More projects · [**Movify**](https://github.com/zaidbinnaveed/Movify) (explainable recommenders) · [**Derm Nexus AI**](https://github.com/zaidbinnaveed/Derm-Nexus-AI) (EfficientNet-B3 lesion classifier, end to end).
-
-<img src="./assets/headers/toolkit.svg" alt="Toolkit" width="100%"/>
-
-**Machine learning:** Python · PyTorch · scikit-learn · pandas · NumPy · OpenCV  
-**Applied AI:** LLM agents · RAG and retrieval · Computer vision · Evaluation and benchmarking · Recommender systems  
-**Product engineering:** React · TypeScript · Next.js · FastAPI · REST · Server-Sent Events  
-**Delivery:** Git · GitHub Actions · Docker · Vercel · Railway · Render
-
-<img src="./assets/headers/principles.svg" alt="Principles" width="100%"/>
-
-1. **State the constraint first.** Privacy, latency, data access, and failure modes should shape the solution.
-2. **Keep evidence close to the claim.** Setup, architecture, limitations, and evaluation belong beside the code.
-3. **Treat UX as part of correctness.** A model output is only useful when a person can understand and act on it.
-4. **Prefer honest scope over inflated language.** Prototype, academic project, and production system are different things.
-
-<img src="./assets/headers/activity.svg" alt="Activity" width="100%"/>
-
-<img src="./assets/year.svg" alt="GitHub contribution calendar for this year" width="100%"/>
-
-<p>
-  <img src="./assets/stats.svg" alt="GitHub activity totals for this year" width="49%"/>
-  <img src="./assets/langs.svg" alt="Language mix across public repositories, by bytes" width="49%"/>
-</p>
-
-<img src="./assets/headers/contact.svg" alt="Contact" width="100%"/>
-
-[Portfolio](https://zaid-portfolio-drab.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/zaid-bin-naveed-b34559293/) · [Email](mailto:zaidbinnaveed04@gmail.com) · [X](https://x.com/ZaidBinNaveed)
-
-<sub>Every image on this page is generated by the scripts in this repository and refreshed daily by <a href="./.github/workflows/refresh.yml">GitHub Actions</a>; no third-party widgets. The palette is viridis, the colormap of the transformer's own attention plots.</sub>
